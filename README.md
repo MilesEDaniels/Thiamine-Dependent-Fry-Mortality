@@ -48,6 +48,9 @@ In the lower plot is a a pie chart that shows the mean estimate of Thiamine-Depe
 
 ---
 
+![plot](WR_TDFM_2026.png)
+---
+
 ![plot](WR_TDFM_2025.png)
 
 ---
